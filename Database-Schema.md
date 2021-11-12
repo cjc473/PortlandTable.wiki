@@ -26,6 +26,7 @@
 | name          | string    | not null, indexed, unique |
 | description   | string    | not null                  |
 | price         | string    | not null                  |
+| neighborhood  | string    | not null                  |
 | owner_id      | string    | not null, indexed         |
 | primary_tag   | string    | not null, indexed         |
 | secondary_tag | string    | indexed                   |
@@ -34,20 +35,35 @@
 | updated_at    | datetime  | not null                  |
 
 
+* index on name, unique: true
+
+* index on owner_id
+
+* index on primary_tag
+
+* index on secondary_tag
+
+* index on tertiary_tag
+
+NOTE: primary, secondary, and tertiary tags are keywords to search for cuisine.
 
 
 # reservations
 
 
-| Column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| id            | integer   | not null, primary key |
-| time          | datetime  | not null              |
-| party_size    | integer   | not null              |
-| restaurant_id | integer   | not null, indexed     |
-| user_id       | string    | not null, indexed     |
-| created_at    | datetime  | not null              |
-| updated_at    | datetime  | not null              |
+| Column name   | data type | details                            |
+|---------------|-----------|------------------------------------|
+| id            | integer   | not null, primary key              |
+| time          | datetime  | not null                           |
+| party_size    | integer   | not null                           |
+| restaurant_id | integer   | not null, indexed, foreign key     |
+| user_id       | string    | not null, indexed, foreign key     |
+| created_at    | datetime  | not null                           |
+| updated_at    | datetime  | not null                           |
+
+* index on restaurant_id
+
+* index on user_id
 
 # reviews
 
