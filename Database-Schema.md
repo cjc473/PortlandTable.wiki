@@ -39,5 +39,27 @@
 # reservations
 
 
+| Column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| time          | datetime  | not null              |
+| party_size    | integer   | not null              |
+| restaurant_id | integer   | not null, indexed     |
+| user_id       | string    | not null, indexed     |
+| created_at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
+
 # reviews
+
+
+| Column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| title         | string    | not null              |
+| body          | text      | not null              |
+| price         | integer   | not null              |
+| restaurant_id | string    | not null, indexed     |
+| author_id     | string    | not null, indexed     |
+| created_at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
 
