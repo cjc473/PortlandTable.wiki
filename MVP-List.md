@@ -51,4 +51,4 @@ PortlandTable, an OpenTable clone, is a website that allows users to book reserv
 
 ### Add Restaurant
 
-* Logged in users can add a new Portland restaurant
+* Logged in users can create a new profile for a restaurant
