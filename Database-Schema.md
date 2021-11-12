@@ -20,6 +20,21 @@
 
 # restaurants
 
+| Column name   | data type | details                   |
+|---------------|-----------|---------------------------|
+| id            | integer   | not null, primary key     |
+| name          | string    | not null, indexed, unique |
+| description   | string    | not null                  |
+| price         | string    | not null                  |
+| owner_id      | string    | not null, indexed         |
+| primary_tag   | string    | not null, indexed         |
+| secondary_tag | string    | indexed                   |
+| tertiary_tag  | string    | indexed                   |
+| created_at    | datetime  | not null                  |
+| updated_at    | datetime  | not null                  |
+
+
+
 
 # reservations
 
