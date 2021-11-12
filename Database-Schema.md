@@ -79,3 +79,6 @@ NOTE: primary, secondary, and tertiary tags are keywords to search for cuisine.
 | created_at    | datetime  | not null                           |
 | updated_at    | datetime  | not null                           |
 
+* index on restaurant_id
+
+* index on author_id
