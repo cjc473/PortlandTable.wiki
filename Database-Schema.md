@@ -20,19 +20,19 @@
 
 # restaurants
 
-| Column name   | data type | details                   |
-|---------------|-----------|---------------------------|
-| id            | integer   | not null, primary key     |
-| name          | string    | not null, indexed, unique |
-| description   | string    | not null                  |
-| price         | string    | not null                  |
-| neighborhood  | string    | not null                  |
-| owner_id      | string    | not null, indexed         |
-| primary_tag   | string    | not null, indexed         |
-| secondary_tag | string    | indexed                   |
-| tertiary_tag  | string    | indexed                   |
-| created_at    | datetime  | not null                  |
-| updated_at    | datetime  | not null                  |
+| Column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| name          | string    | not null, indexed, unique      |
+| description   | string    | not null                       |
+| price         | string    | not null                       |
+| neighborhood  | string    | not null                       |
+| owner_id      | string    | not null, indexed, foreign key |
+| primary_tag   | string    | not null, indexed              |
+| secondary_tag | string    | indexed                        |
+| tertiary_tag  | string    | indexed                        |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
 
 
 * index on name, unique: true
@@ -68,14 +68,14 @@ NOTE: primary, secondary, and tertiary tags are keywords to search for cuisine.
 # reviews
 
 
-| Column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| id            | integer   | not null, primary key |
-| title         | string    | not null              |
-| body          | text      | not null              |
-| price         | integer   | not null              |
-| restaurant_id | string    | not null, indexed     |
-| author_id     | string    | not null, indexed     |
-| created_at    | datetime  | not null              |
-| updated_at    | datetime  | not null              |
+| Column name   | data type | details                            |
+|---------------|-----------|------------------------------------|
+| id            | integer   | not null, primary key              |
+| title         | string    | not null                           |
+| body          | text      | not null                           |
+| price         | integer   | not null                           |
+| restaurant_id | string    | not null, indexed, foreign key     |
+| author_id     | string    | not null, indexed, foreign key     |
+| created_at    | datetime  | not null                           |
+| updated_at    | datetime  | not null                           |
 
