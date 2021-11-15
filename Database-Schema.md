@@ -27,7 +27,6 @@
 | `description`   | string    | not null                       |
 | `price`         | string    | not null                       |
 | `neighborhood`  | string    | not null                       |
-| `owner_id`      | string    | not null, indexed, foreign key |
 | `primary_tag`   | string    | not null, indexed              |
 | `secondary_tag` | string    | indexed                        |
 | `tertiary_tag`  | string    | indexed                        |
@@ -36,8 +35,6 @@
 
 
 * index on `name`, unique: true
-
-* index on `owner_id`
 
 * index on `primary_tag`
 
