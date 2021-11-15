@@ -2,14 +2,15 @@
 {
   entities: {
     users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",       
+      5: {
+        id: 5,
+        username: "DumplingMom79",  
+        email: "dumplingmom79@gmail.com"
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      15: {
+        id: 15,
+        username: "fine_diner_6",
+        email: "finediner6@gmail.com"
       }
     },
     restaurants: {
@@ -17,6 +18,7 @@
         id: 1,
         body: "bluebirds like blueberries",
         authorId: 11,
+
       },
       2: {
         id: 2,
@@ -53,6 +55,6 @@
     login: ["Incorrect username or password"],
     chirpForm: ["Chirp body cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 20 }
 }
 ```
