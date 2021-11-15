@@ -70,6 +70,7 @@ NOTE: primary, secondary, and tertiary tags are keywords to search for cuisine.
 | `id`            | integer   | not null, primary key              |
 | `title`         | string    | not null                           |
 | `body`          | text      | not null                           |
+| `score`         | integer   | not null                           |
 | `restaurant_id` | string    | not null, indexed, foreign key     |
 | `author_id`     | string    | not null, indexed, foreign key     |
 | `created_at`    | datetime  | not null                           |
