@@ -12,9 +12,10 @@ PortlandTable, an OpenTable clone, is a website that allows users to book reserv
 * Users can't book reservations, leave reviews, or add a new restaurant without logging in
 
 
-### 3. View Restaurants (11/23/21, 2 days)
+### 3. Restaurants (11/23/21, 2 days)
 
-* Users can view restaurants page
+* Users can view a list of restaurants
+* Users can view details about each restaurant
 
 
 ### 4. Search Restaurants (11/25/21, 2 days)
