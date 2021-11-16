@@ -1,26 +1,26 @@
 ### Component Routes
 
-* /
-  * Home
+* `/`
+  * `Home`
 
-* /users/:userId
-  * UserProfile
-  * UpcomingReservationIndex
-    * UpcomingReservationIndexItem
-  * PastReviewIndex
-    * PastReviewIndexItem
+* `/users/:userId`
+  * `UserProfile`
+  * `UpcomingReservationIndex`
+    * `UpcomingReservationIndexItem`
+  * `PastReviewIndex`
+    * `PastReviewIndexItem`
 
-* /search
-  * RestaurantsIndex
-  * RestaurantsFilter
+* `/search`
+  * `RestaurantsIndex`
+  * `RestaurantsFilter`
 
-* /restaurants/:restaurantId
-  * RestaurantDetails
-  * RestaurantReservationIndex
-  * RestaurantReviewIndex
+* `/restaurants/:restaurantId`
+  * `RestaurantDetails`
+  * `RestaurantReservationIndex`
+  * `RestaurantReviewIndex`
 
-*/reservations/:reservationId
-  * CreateReservationForm
+* `/reservations/:reservationId`
+  * `CreateReservationForm`
 
 ### Modals
 * `Login`
