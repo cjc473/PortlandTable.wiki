@@ -1,7 +1,8 @@
 ### Component Routes
 
+* * 
 * /
-> * Home
+* Home
 
 * /users/:userId
 ** UserProfile
