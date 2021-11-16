@@ -84,6 +84,7 @@
   },
   ui: {
     loading: true/false,
+    modal: true/false
   },
   errors: {
     login: ["Incorrect username or password"],
