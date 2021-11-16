@@ -11,14 +11,16 @@
     * PastReviewIndexItem
 
 * /search
-** RestaurantsIndex
-** RestaurantsFilter
+  * RestaurantsIndex
+  * RestaurantsFilter
+
 * /restaurants/:restaurantId
-** RestaurantDetails
-** RestaurantReservationIndex
-** RestaurantReviewIndex
+  * RestaurantDetails
+  * RestaurantReservationIndex
+  * RestaurantReviewIndex
+
 */reservations/:reservationId
-** CreateReservationForm
+  * CreateReservationForm
 
 ### Modals
 * `Login`
