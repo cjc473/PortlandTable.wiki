@@ -33,13 +33,15 @@ PortlandTable, an OpenTable clone, is a website that allows users to book reserv
 ### 6. Reviews (11/29/21, 2 days)
 
 * Logged in users can post a review
+* Logged in users can edit and delete their previous reviews
 * Users can see all reviews for restaurant
 
 
 ### 7. User Profile (12/1/21, 2 days)
 
-* Logged in users can delete and edit their reviews
-* Logged in users can view and delete any upcoming reservations
+* Logged in users can view and manage their reviews
+* Logged in users can update their account and change password/email
+* Logged in users can view and manage their upcoming reservations
 
 
 ## BONUS
