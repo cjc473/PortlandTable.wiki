@@ -19,7 +19,7 @@
   * `RestaurantReservationIndex`
   * `RestaurantReviewIndex`
 
-* `/reservations/:reservationId`
+* `/reservations/new`
   * `CreateReservationForm`
 
 ### Modals
