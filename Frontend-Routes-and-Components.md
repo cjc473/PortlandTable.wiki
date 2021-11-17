@@ -16,7 +16,6 @@
 
 * `/restaurants/:restaurantId`
   * `RestaurantDetails`
-  * `RestaurantReservationIndex`
   * `RestaurantReviewIndex`
 
 * `/reservations/new`
