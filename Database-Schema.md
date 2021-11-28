@@ -25,7 +25,7 @@
 | `id`            | integer   | not null, primary key          |
 | `name`          | string    | not null, indexed, unique      |
 | `description`   | text      | not null                       |
-| `price`         | integer   | not null                       |
+| `price`         | string    | not null                       |
 | `neighborhood`  | string    | not null                       |
 | `primary_tag`   | string    | not null, indexed              |
 | `secondary_tag` | string    | indexed                        |
