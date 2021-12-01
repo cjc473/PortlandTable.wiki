@@ -54,7 +54,7 @@ NOTE: primary, secondary, and tertiary tags are keywords to search for cuisine.
 | `time`          | datetime  | not null                           |
 | `party_size`    | integer   | not null                           |
 | `restaurant_id` | integer   | not null, indexed, foreign key     |
-| `user_id`       | string    | not null, indexed, foreign key     |
+| `user_id`       | integer   | not null, indexed, foreign key     |
 | `created_at`    | datetime  | not null                           |
 | `updated_at`    | datetime  | not null                           |
 
