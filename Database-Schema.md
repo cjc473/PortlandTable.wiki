@@ -51,7 +51,8 @@ NOTE: primary, secondary, and tertiary tags are keywords to search for cuisine.
 | Column name   | data type | details                            |
 |---------------|-----------|------------------------------------|
 | `id`            | integer   | not null, primary key              |
-| `time`          | datetime  | not null                           |
+| `date`          | date      | not null                           |
+| `time`          | string    | not null                           |
 | `party_size`    | integer   | not null                           |
 | `restaurant_id` | integer   | not null, indexed, foreign key     |
 | `user_id`       | integer   | not null, indexed, foreign key     |
